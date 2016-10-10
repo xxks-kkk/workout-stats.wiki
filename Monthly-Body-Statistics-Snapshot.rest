@@ -35,20 +35,20 @@ Measured Date: September 10th, 2016 11:40 pm
 +--------------------------------+-------------+----------------------+
 | Height                         | 175  cm     |                      |
 +--------------------------------+-------------+----------------------+
-| Weight                         | 77.5 kg     |  pounds (lbs.) |
+| Weight                         | 77.5 kg     | 170.85 pounds (lbs.) |
 +--------------------------------+-------------+----------------------+
-| Waist Circumference (腰围)     | 95 cm       |  inch         |
+| Waist Circumference (腰围)     | 95 cm       | 37.4016 inch         |
 +--------------------------------+-------------+----------------------+
-| Wrist Circumference (腕围)     | 17 cm       | inch           |
+| Wrist Circumference (腕围)     | 17 cm       | 6.69291 inch         |
 +--------------------------------+-------------+----------------------+
-| Hip Circumference (臀围)       | 102 cm      | inch         |
+| Hip Circumference (臀围)       | 102 cm      | 40.1575 inch         |
 +--------------------------------+-------------+----------------------+
-| Forearm Circumference (前臂围) | 23 cm       | inch         |
+| Forearm Circumference (前臂围) | 23 cm       | 9.05512 inch         |
 +--------------------------------+-------------+----------------------+
-| Neck Circumference (脖围)      | 40 cm       | 14.9606 inch         |
+| Neck Circumference (脖围)      | 40 cm       | 15.748 inch          |
 +--------------------------------+-------------+----------------------+
 
-body fat percentage =  [1]_,  [2]_,  [3]_
+body fat percentage = 26% [1]_, 22.7% [2]_,  25% [3]_
 
 .. [1] http://www.active.com/fitness/calculators/bodyfat
 .. [2] http://www.calculator.net/body-fat-calculator.html
