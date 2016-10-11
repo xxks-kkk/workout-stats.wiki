@@ -3,3 +3,4 @@
 | 10/06/16   | Running | 15:41      | 18'    | 2.25 laps around neighborhood building blocks |
 | 10/09/16   | Running | 21:45      | 27'    | 3 laps around neighborhood building blocks    |
 | 10/10/16   | insanity| 11:40      | 40'    |                                               |
+| 10/10/16   | Running | 22:34      | 27'    | 3 laps around neighborhood building blocks    |
