@@ -1,0 +1,3 @@
+- [Row](http://www.bodybuilding.com/exercises/detail/view/name/one-arm-dumbbell-row)
+- [Lying Leg Raise](http://www.bodybuilding.com/exercises/detail/view/name/flat-bench-lying-leg-raise)
+- [Standing Twist](https://www.youtube.com/watch?v=I5YbtdqK6g0)
