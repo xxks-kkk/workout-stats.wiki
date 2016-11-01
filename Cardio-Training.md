@@ -14,3 +14,4 @@
 | 10/28/16   | Running | 17:11      | 33'    | 4 laps around neighborhood building blocks    |
 | 10/29/16   | Running | 14:42      | 33'    | 4 laps around neighborhood building blocks    |
 | 10/30/16   | Running | 14:38      | 33'    | 4 laps around neighborhood building blocks    |
+| 10/31/16   | Running | 22:52      | 36'    | 4 laps around neighborhood building blocks    |
