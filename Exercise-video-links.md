@@ -3,3 +3,4 @@
 - [Standing Twist](https://www.youtube.com/watch?v=I5YbtdqK6g0)
 - [Lying Triceps Extension](http://www.bodybuilding.com/exercises/detail/view/name/lying-dumbbell-tricep-extension)
 - [Bench Press](http://www.bodybuilding.com/exercises/detail/view/name/dumbbell-bench-press)
+- [Triceps Kickbacks](http://www.bodybuilding.com/exercises/detail/view/name/tricep-dumbbell-kickback)
