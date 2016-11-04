@@ -2,3 +2,4 @@
 - [Lying Leg Raise](http://www.bodybuilding.com/exercises/detail/view/name/flat-bench-lying-leg-raise)
 - [Standing Twist](https://www.youtube.com/watch?v=I5YbtdqK6g0)
 - [Lying Triceps Extension](http://www.bodybuilding.com/exercises/detail/view/name/lying-dumbbell-tricep-extension)
+- [Bench Press](http://www.bodybuilding.com/exercises/detail/view/name/dumbbell-bench-press)
