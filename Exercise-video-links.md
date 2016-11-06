@@ -5,3 +5,4 @@
 - [Bench Press](http://www.bodybuilding.com/exercises/detail/view/name/dumbbell-bench-press)
 - [Triceps Kickbacks](http://www.bodybuilding.com/exercises/detail/view/name/tricep-dumbbell-kickback)
 - [Hammer Curl](http://www.bodybuilding.com/exercises/detail/view/name/hammer-curls)
+- [Chest Fly](http://www.bodybuilding.com/exercises/detail/view/name/dumbbell-flyes)
