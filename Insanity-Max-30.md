@@ -1,5 +1,5 @@
 - [Training videos from Bilibili](http://www.bilibili.com/video/av3020289/)
-- [Training schedule from Baidu](https://wenku.baidu.com/v**iew/7555122a0029bd64793e2c0a.html)**
+- [Training schedule from Baidu](https://wenku.baidu.com/view/7555122a0029bd64793e2c0a.html)
 
 **Here is my training stats**
 
