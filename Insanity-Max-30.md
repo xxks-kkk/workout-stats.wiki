@@ -1,7 +1,7 @@
 - [Training videos from Bilibili](http://www.bilibili.com/video/av3020289/)
-- [Training schedule from Baidu](https://wenku.baidu.com/view/7555122a0029bd64793e2c0a.html)
+- [Training schedule from Baidu](https://wenku.baidu.com/v**iew/7555122a0029bd64793e2c0a.html)**
 
-Here is my training stats
+**Here is my training stats**
 
 | Week | Date                 | Content          | Break Time                                                          |
 |------|----------------------|------------------|---------------------------------------------------------------------|
@@ -9,7 +9,7 @@ Here is my training stats
 | 1    | 05/29/17 (Monday)    | Tabata Power     | 14'02'', 15'03'', 29'30''                                           |
 | 1    | 05/30/17 (Tuesday)   | Sweat Interval   | 9'40'', 12'56'', 17'56''                                            |
 | 1    | 05/31/17 (Wednesday) | Tabata Power     | 29'20''                                                                    |
-|      |                      |                  |                                                                     |
+| 1     |06/01/17 (Thursday)  | Friday fight round 1 | 8'44'', 11'50'', 17'57'', 19'33'', 20'11'', 24'26''|
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
