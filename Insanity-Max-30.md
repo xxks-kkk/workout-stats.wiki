@@ -8,9 +8,9 @@
 | 1    | 05/28/17 (Sunday)    | Cardio Challenge | 7'11'', 7'53'', 9'52'', 16'57'', 18'31'', 19'51'', 21'35'', 27'03'' |
 | 1    | 05/29/17 (Monday)    | Tabata Power     | 14'02'', 15'03'', 29'30''                                           |
 | 1    | 05/30/17 (Tuesday)   | Sweat Interval   | 9'40'', 12'56'', 17'56''                                            |
-| 1    | 05/31/17 (Wednesday) | Tabata Power     | 29'20''                                                                    |
-| 1     |06/01/17 (Thursday)  | Friday fight round 1 | 8'44'', 11'50'', 17'57'', 19'33'', 20'11'', 24'26''|
-|      |                      |                  |                                                                     |
+| 1    | 05/31/17 (Wednesday) | Tabata Power     | 29'20''                                                             |
+| 1    | 06/01/17 (Thursday)  | Friday fight round 1 | 8'44'', 11'50'', 17'57'', 19'33'', 20'11'', 24'26''             |
+| 1    | 06/02/17 (Friday)    | Tabata Power /  Pulse / Ab Attack: 10  | 9'48'', 11'45'' /  /                          |
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
