@@ -10,8 +10,8 @@
 | 1    | 05/30/17 (Tuesday)   | Sweat Interval   | 9'40'', 12'56'', 17'56''                                            |
 | 1    | 05/31/17 (Wednesday) | Tabata Power     | 29'20''                                                             |
 | 1    | 06/01/17 (Thursday)  | Friday fight round 1 | 8'44'', 11'50'', 17'57'', 19'33'', 20'11'', 24'26''             |
-| 1    | 06/02/17 (Friday)    | Tabata Power /  Pulse / Ab Attack: 10  | 9'48'', 11'45'' /  /                          |
-|      |                      |                  |                                                                     |
+| 1    | 06/02/17 (Friday)    | Tabata Power     | 9'48'', 11'45''                                                     |
+| 1    | 06/03/17 (Saturday)  | Pulse            |                                                                     |
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
 |      |                      |                  |                                                                     |
