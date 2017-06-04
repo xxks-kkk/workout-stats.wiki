@@ -2,11 +2,17 @@ This page contains my attempts to build diet menus.
 
 **Goal:** Daily consumption between 1800 cal and 1900 cal
 
-|           | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
-|-----------|--------|---------|-----------|----------|--------|----------|--------|
-| Breakfast |        |         |           |          |        |          |        |
-| Lunch     |        |         |           |          |        |          |        |
-| Dinner    |        |         |           |          |        |          |        |
+- Week 06/05/17
+
+|           | Breakfast | Lunch                   | Dinner | Calorie Total |
+|-----------|-----------|-------------------------|--------|---------------|
+| Monday    | 蛋炒饭    | Cheat Meal (Team lunch) |        |               |
+| Tuesday   |           |                         |        |               |
+| Wednesday |           |                         |        |               |
+| Thursday  |           |                         |        |               |
+| Friday    |           |                         |        |               |
+| Saturday  |           |                         |        |               |
+| Sunday    |           |                         |        |               |
 
 
 ## Reference
