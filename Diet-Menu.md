@@ -14,6 +14,9 @@ This page contains my attempts to build diet menus.
 | Saturday  |           |                         |        |               |
 | Sunday    |           |                         |        |               |
 
+- 蛋炒饭： 米饭 （268.1g）, 鸡蛋x2 (105.4g), 橄榄油 (8.2g），黄瓜 （68.9g） = 544.37 cal
+- 带鱼：
+
 
 ## Reference
 
