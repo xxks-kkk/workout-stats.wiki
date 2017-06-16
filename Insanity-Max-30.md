@@ -24,3 +24,4 @@
 | 3    | 06/13/17 (Tuesday) | Tabata Power |  |
 | 3    | 06/14/17 (Wednesday) | Sweat Intervals / 360 Abs | 8'29'', 12'53'', 22'27'' / 49'', 1'44'', 3'34'' |
 | 3    | 06/15/17 (Thursday)  | Tabata Power ||
+| 3    | 06/16/17 (Friday) | Friday Fight Round 1 | 8'30'', 11'45'', 17'08'', 23'24''|
