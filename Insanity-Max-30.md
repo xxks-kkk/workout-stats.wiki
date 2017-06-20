@@ -28,3 +28,4 @@
 | 3    | 06/17/17 (Saturday) | Pulse / Ab Attack: 10 | |
 | 3    | 06/18/17 (Sunday) | Cardio Challenge ||
 | 4    | 06/19/17 (Monday) | Cardio Challenge / 360 Abs | |
+| 4    | 06/20/17 (Tuesday) | Tabata Power | |
