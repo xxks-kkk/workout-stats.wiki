@@ -29,3 +29,4 @@
 | 3    | 06/18/17 (Sunday) | Cardio Challenge ||
 | 4    | 06/19/17 (Monday) | Cardio Challenge / 360 Abs | |
 | 4    | 06/20/17 (Tuesday) | Tabata Power | |
+| 4    | 06/21/17 (Wednesday) | Sweat Interval / MAX OUT Abs | |
