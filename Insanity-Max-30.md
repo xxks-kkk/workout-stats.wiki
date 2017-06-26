@@ -28,5 +28,10 @@
 | 3    | 06/17/17 (Saturday) | Pulse / Ab Attack: 10 | |
 | 3    | 06/18/17 (Sunday) | Cardio Challenge ||
 | 4    | 06/19/17 (Monday) | Cardio Challenge / 360 Abs | |
-| 4    | 06/20/17 (Tuesday) | Tabata Power | |
-| 4    | 06/21/17 (Wednesday) | Sweat Interval / MAX OUT Abs | |
+| 4    | 06/20/17 (Tuesday) | Tabata Power | 17', 18'48'', 23, 27' |
+| 4    | 06/21/17 (Wednesday) | Sweat Interval / MAX OUT Abs | 7'40'', 16'15'', 18', 24', 27'21'' |
+| 4    | 06/22/17 (Thursday) | Tabata Power | |
+| 4    | 06/23/17 (Friday) | Friday Fight Round 1 | 8'53'', 12'33', 17'20'', 19'40'', 23'16''|
+| 4    | 06/24/17 (Saturday) | Pulse / Ab attack: 10 |   / 4'20'' |
+| 4    | 06/25/17 (Sunday) | Rest | |
+| 5    | 06/26/17 (Monday) | MAX OUT cardio | |
