@@ -35,3 +35,16 @@
 | 4    | 06/24/17 (Saturday) | Pulse / Ab attack: 10 |   / 4'20'' |
 | 4    | 06/25/17 (Sunday) | Rest | |
 | 5    | 06/26/17 (Monday) | MAX OUT cardio | |
+| 5    | 06/27/17 (Tuesday) | MAX OUT power | |
+| 5    | 06/28/17 (Wednesday) | MAX OUT sweat | |
+| 5    | 06/29/17 (Thursday) | MAX OUT strength | |
+| 5    | 06/30/17 (Friday) | Friday Fight round 2 | |
+| 5    | 07/01/17 (Saturday) | Pulse | |
+| 5    | 07/02/17 (Sunday) | Rest | |
+| 6    | 07/03/17 (Monday) | MAX OUT cardio / Ab attack: 10 | |
+| 6    | 07/04/17 (Tuesday) | MAX OUT power | |
+| 6    | 07/05/17 (Wednesday) | MAX OUT sweat / Ab attack: 10 | NA |
+| 6    | 07/06/17 (Thursday) | MAX OUT strength | NA |
+| 6    | 07/07/17 (Friday) | Friday Fight round 2 | |
+| 6    | 07/08/17 (Saturday) | MAX OUT strength | |
+| 6    | 07/09/17 (Sunday) | MAX OUT sweat / Ab attack: 10 | | 
