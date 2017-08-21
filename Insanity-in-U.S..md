@@ -1,3 +1,4 @@
 - 08/14/17 Cardio Challenge
 - 08/16/17 Sweat Interval
 - 08/17/17 Tabata Strength
+- 08/21/17 Cardio Challenge
