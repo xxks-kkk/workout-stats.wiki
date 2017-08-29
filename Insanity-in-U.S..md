@@ -5,3 +5,4 @@
 - 08/22/17 Tabata Power
 - 08/23/17 Sweat Interval / Abs attack 10
 - 08/24/17 Tabata Power
+- 08/28/17 Cardio Challenge
