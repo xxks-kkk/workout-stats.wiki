@@ -10,3 +10,4 @@
 - 08/30/17 Sweat Interval
 - 09/04/17 Cardio Challenge
 - 09/06/17 Tabata Power
+- 09/07/17 Sweat Interval
