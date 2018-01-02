@@ -48,3 +48,4 @@
 | 6    | 07/07/17 (Friday) | Friday Fight round 2 | |
 | 6    | 07/08/17 (Saturday) | MAX OUT strength | |
 | 6    | 07/09/17 (Sunday) | MAX OUT sweat / Ab attack: 10 | | 
+| 6    | 01/01/18 (Monday) | Cardio Challenge | | 
