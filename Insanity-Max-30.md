@@ -49,3 +49,4 @@
 | 6    | 07/08/17 (Saturday) | MAX OUT strength | |
 | 6    | 07/09/17 (Sunday) | MAX OUT sweat / Ab attack: 10 | | 
 | 6    | 01/01/18 (Monday) | Cardio Challenge | | 
+| 6    | 01/02/18 (Tuesday) | Tabata Power | | 
