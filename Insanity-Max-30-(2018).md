@@ -8,3 +8,4 @@
 | 01/01/18 (Monday)    | Cardio Challenge |
 | 01/02/18 (Tuesday)   | Tabata Power     |
 | 01/03/18 (Wednesday) | Sweat Interval   |
+| 06/19/18 (Monday)    | Cardio Challenge |
